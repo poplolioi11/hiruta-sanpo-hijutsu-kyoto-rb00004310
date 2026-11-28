@@ -1,0 +1,3121 @@
+{
+  "schema": "antique-public-initial-transcription/1",
+  "offset_basis": "unicode-codepoint-0-half-open",
+  "document": {
+    "id": "KYOTO-RB00004310",
+    "title": "東翁蛭田先生產法秘術",
+    "version": "0.1.0",
+    "compiler": {
+      "name": "曲宸宇",
+      "citation_name": "Chu, Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    },
+    "source": {
+      "catalog_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004310",
+      "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004310/manifest.json",
+      "manifest_sha256": "4ffb4449637b8387baee675e106a8069c7d1b73c0b6761fb0eff3f8d8cef42b7",
+      "holding": "京都大學附屬圖書館本館・富士川文庫 / Main Library, Kyoto University, Fujikawa Collection",
+      "edition": "京都大學富士川文庫藏和大寫本一冊，ト/198。",
+      "image_reuse_terms": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse"
+    },
+    "quality_status": "ai-initial-transcription",
+    "first_pass_models": [
+      "claude-opus-5-5"
+    ],
+    "independent_collation": "not-performed",
+    "human_collation": "not-performed",
+    "publication_status": "versioned-initial-transcription",
+    "text_rights_status": "historical-text-protection-term-expired-per-cited-evidence"
+  },
+  "scope": {
+    "included_image_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "source_images_total": 14,
+    "outside_scope_image_numbers": [
+      1,
+      2
+    ],
+    "excluded_contemporary_marks": 4,
+    "unit_layers": {
+      "note": 4,
+      "paratext": 2,
+      "body": 171
+    },
+    "transcription_units": 177,
+    "uncertainty_records": 77,
+    "gap_records": 2
+  },
+  "pages": [
+    {
+      "id": "p003",
+      "order": 1,
+      "label": "館方影像 3",
+      "source_image_number": 3,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p3",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00003_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "cdc9b4970ef6ac3fc6f81eca26e29c95b1e47f3c4d1576b8e5f73f93210e0ebd",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 1
+    },
+    {
+      "id": "p004",
+      "order": 2,
+      "label": "館方影像 4",
+      "source_image_number": 4,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p4",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00004_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "28871081bc6df1f9861ad9349b9135c8b6497aecf2238023a7f8a7449019372c",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 3
+    },
+    {
+      "id": "p005",
+      "order": 3,
+      "label": "館方影像 5",
+      "source_image_number": 5,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p5",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00005_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "e211691e55e705112b12e8c34cb70120a0660edb314951442b326406634da32d",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p006",
+      "order": 4,
+      "label": "館方影像 6",
+      "source_image_number": 6,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p6",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00006_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "c71a5ead3fe8432d5493389b8ecf216b3429b07c35fe3855fa0629dc5428885b",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p007",
+      "order": 5,
+      "label": "館方影像 7",
+      "source_image_number": 7,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p7",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00007_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "0aaf10565ad65f648e20fc4cf641cfbc6f81606947cf8541c7746328acbb5364",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p008",
+      "order": 6,
+      "label": "館方影像 8",
+      "source_image_number": 8,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p8",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00008_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "5de537c1c9529b952ca603a05c4982c92c7017739d10625f94eb0714cf95ef43",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p009",
+      "order": 7,
+      "label": "館方影像 9",
+      "source_image_number": 9,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p9",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00009_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "5feeae9f999cc49e2ea5ac895c878c82607889ecb49c7ec49f458fc1c665fcba",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p010",
+      "order": 8,
+      "label": "館方影像 10",
+      "source_image_number": 10,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p10",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00010_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "7fd4a94eb3ef7eb7614a41e2ccff56c25340dc0da893b8245ef909753359f2e2",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p011",
+      "order": 9,
+      "label": "館方影像 11",
+      "source_image_number": 11,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p11",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00011_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "7d882fcf79363115a977c8c46168b6a52d44ecd64ec7f0dacc1f2aaf571ca120",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p012",
+      "order": 10,
+      "label": "館方影像 12",
+      "source_image_number": 12,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p12",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00012_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "bb853b656bb755f9473e8ce996cf453953c1b687cbe9224534626addbb517f1d",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p013",
+      "order": 11,
+      "label": "館方影像 13",
+      "source_image_number": 13,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p13",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00013_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "7734ad7c515f33fa429d38f6e99df9c8f5e9c4cb7abb77269e0b1a8e4a3d7e78",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p014",
+      "order": 12,
+      "label": "館方影像 14",
+      "source_image_number": 14,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004310/canvas/p14",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004310%2FRB00004310_00014_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "d2e32fc85be4672eafc9a6b06f9fb7c0d7c5f6206d90494361a8831ffdc47ad6",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "included-without-text",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    }
+  ],
+  "units": [
+    {
+      "id": "p003-u001",
+      "order": 1,
+      "page_id": "p003",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "二天ヱラーシキスアルニカ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 3,
+          "candidates": [
+            "二天ヱ",
+            "二天エ"
+          ],
+          "reason": "折入紙條右欄上段淡筆，字形細小，難以確定"
+        },
+        {
+          "offset": 3,
+          "length": 5,
+          "candidates": [
+            "ラーシキス"
+          ],
+          "reason": "淡筆片假名，中間的長音符與シ形不清"
+        },
+        {
+          "offset": 8,
+          "length": 4,
+          "candidates": [
+            "アルニカ"
+          ],
+          "reason": "淡筆片假名，ニカ二字尤淡"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p003-u002",
+      "order": 2,
+      "page_id": "p003",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "動物性土ノ切アリ又熱□間ハ定氣ト同志□二覚",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 4,
+          "candidates": [
+            "動物性土"
+          ],
+          "reason": "左欄首段極淡，靠近折痕，字形不確定"
+        },
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "切"
+          ],
+          "reason": "淡筆，筆畫不全"
+        },
+        {
+          "offset": 9,
+          "length": 1,
+          "candidates": [
+            "熱"
+          ],
+          "reason": "淡筆，字形不確定"
+        },
+        {
+          "offset": 13,
+          "length": 2,
+          "candidates": [
+            "定氣"
+          ],
+          "reason": "淡筆，字形不確定"
+        },
+        {
+          "offset": 15,
+          "length": 3,
+          "candidates": [
+            "同志ヲ",
+            "同志"
+          ],
+          "reason": "淡筆，第三字以下難以分辨"
+        },
+        {
+          "offset": 19,
+          "length": 2,
+          "candidates": [
+            "二覚"
+          ],
+          "reason": "下段淡筆，近紙條皺褶處；其下仍有不能確認的極淡筆痕"
+        }
+      ],
+      "gaps": [
+        {
+          "offset": 10,
+          "extent": "unknown",
+          "cause": "source-illegible",
+          "reason": "熱字下方淡筆模糊，無法分字"
+        },
+        {
+          "offset": 18,
+          "extent": "unknown",
+          "cause": "source-illegible",
+          "reason": "同志下方淡筆模糊，無法分字"
+        }
+      ]
+    },
+    {
+      "id": "p003-u003",
+      "order": 3,
+      "page_id": "p003",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "東翁蛭田先生産傳十七條",
+      "bbox": [
+        893,
+        240,
+        978,
+        968
+      ],
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p004-u001",
+      "order": 4,
+      "page_id": "p004",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "東翁蛭田先生産法秘術",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p004-u002",
+      "order": 5,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "胎婦従五月ノ戒",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p004-u003",
+      "order": 6,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "难産無ラシムル腹育ノ法ハ先医者婦ノ右ニ坐シ左",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "難"
+          ],
+          "reason": "字形作简省的「难」，照所見錄"
+        },
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "育"
+          ],
+          "reason": "筆畫稍草，暫讀作育"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u004",
+      "order": 7,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右ノ手ヲ以テ小腹ヲ候ヒ見ルニ悪キ所ハナシ亦第",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 1,
+          "candidates": [
+            "候",
+            "使"
+          ],
+          "reason": "人旁右側筆畫不清，可讀作候或使"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u005",
+      "order": 8,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一ニ腹帯ヲ禁ス房事ヲ為サス強キ働ヲ為サス足ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p004-u006",
+      "order": 9,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "踡テ子ルヿヲナサヾル者ハ臨月ニ至リテ安産スル",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "踡",
+            "蹉"
+          ],
+          "reason": "足旁右側字形難以確定"
+        },
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "ヿ"
+          ],
+          "reason": "コト合字形，照所見錄"
+        },
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "ヾ",
+            "ゞ"
+          ],
+          "reason": "疊字濁點符號形態不易分辨"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u007",
+      "order": 10,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "者ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p004-u008",
+      "order": 11,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又曰大ニ師傳ハ腹帯ヲ禁スト虽𪜈是ハ則細キ帯ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "大",
+            "太"
+          ],
+          "reason": "未見點畫，照所見錄作大"
+        },
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [
+            "虽",
+            "雖"
+          ],
+          "reason": "字形作简省的「虽」"
+        },
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "𪜈",
+            "氏"
+          ],
+          "reason": "字形近「氏」，按上下文應是ドモ合字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u009",
+      "order": 12,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ腹中ヲ差別ナシニ緊縛スルヿナリ故ニ腹帯ハ薄",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 1,
+          "candidates": [
+            "縛"
+          ],
+          "reason": "右旁筆畫草略，暫讀作縛"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u001",
+      "order": 13,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "キ木綿ニテ三重廻シ幅ヲ一面ニ縫ヒトメ置クナレ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u002",
+      "order": 14,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ又宜シキナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u003",
+      "order": 15,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "次ニ食物ニ意ヲツヽケテ敬ムナレハ墮胎ト難產ノ患",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "、"
+          ],
+          "reason": "ツ下小點形，可能是重文號，也可能是讀點"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u004",
+      "order": 16,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハナキモノナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u005",
+      "order": 17,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "順、產七ケ條",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "ヽ"
+          ],
+          "reason": "順字右下小點，性質未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u006",
+      "order": 18,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "頭大ナル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u007",
+      "order": 19,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "先此頭大ト稱スルハ医ノ右手ノ次指ト中指ニテ候",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u008",
+      "order": 20,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヒ見ルニ横、骨ノ內廻ラサルキハ頭大ト知ルヘシ其",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [
+            "キ",
+            "時"
+          ],
+          "reason": "字形似キ，疑為トキ合字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u009",
+      "order": 21,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "旼ハ右手ノ中指ニテ脳ヲ去リ其旼次指ハ兒ノ頭ヘ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "字形作日旁加攵，疑為時的異體"
+        },
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "同上，疑為時的異體"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u010",
+      "order": 22,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "入中指ハ頭ト子宮ノ間ヘサシ催生立旼ニ指ヒ子リ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 15,
+          "length": 1,
+          "candidates": [
+            "ス"
+          ],
+          "reason": "字形介於立與ス之間"
+        },
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "疑為時的異體"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u011",
+      "order": 23,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "スクナレハ頭骨タヽマル者ナリ其旼次指ト中指ヲ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 15,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "疑為時的異體"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u012",
+      "order": 24,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "頭ヘ入其旼医ノ膝ハ婦ノ右ノ章門ニアテ左ノ手ハ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "疑為時的異體"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u013",
+      "order": 25,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "婦ノ左リノ章門ニアテ肘ハ鳩尾ノ前ニ当押下ス是",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u014",
+      "order": 26,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ胸下分辨ノ術ト云右ノ次指ト中指ニテモヒキ出",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u015",
+      "order": 27,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "スナレハ兒出ルト後產ハ即坐ニ下ル者ナリ又是ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u016",
+      "order": 28,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "催生ノ術トモ云ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u017",
+      "order": 29,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "頭ヲ顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u018",
+      "order": 30,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是則陽体ナリ婦ノ横、骨ヘ兒ノ頭ヲ係ル知ラスメ押",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u019",
+      "order": 31,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "カ故ニ頭ヲ顕スナリ其旼ハ右ノ次指ト中指ヲ出タ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "疑為時的異體"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u020",
+      "order": 32,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ル処ヘ当左手ハ婦ノ横、骨ノ際ヘタテニアテ婦ノツ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u001",
+      "order": 33,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ク息ノキ左右一斉ニ押上ルナレハ横、骨ヨリ頭ハヅ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "キ",
+            "時"
+          ],
+          "reason": "疑為トキ合字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u002",
+      "order": 34,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "レテ出ル者ナリ其時モ胸下分辨ノ術ニテ押下シ右",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u003",
+      "order": 35,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノ次指ト中指ニテモコキ出スナレハ猜ミトメ出ル",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 16,
+          "length": 2,
+          "candidates": [
+            "靖々",
+            "猜々"
+          ],
+          "reason": "首字字形未定，次字或為ミ或為重文號"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u004",
+      "order": 36,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "モノナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u005",
+      "order": 37,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "頤、ヲ出ス者",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "顋"
+          ],
+          "reason": "頁旁字形左旁未能確定"
+        },
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "ヽ"
+          ],
+          "reason": "字右下小點，性質未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u006",
+      "order": 38,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是則チ陰体ナリ婦ノ横骨ニ兒ノ頭カヽルヲ知ズメ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u007",
+      "order": 39,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "押カ故ニヲトガイヲ顕ス也其時モ右手ノ次指ト中",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u008",
+      "order": 40,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "指ヲ以テ出タル処ニ当左手ハ婦ノ横、骨ノキハヘタ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u009",
+      "order": 41,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テニ当テ婦ノ呼気ノキ左右一度ニ押上ルナレハ横、",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 1,
+          "candidates": [
+            "キ",
+            "時"
+          ],
+          "reason": "疑為トキ合字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u010",
+      "order": 42,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "骨ヨリ兒頭ハヅレテ出ル者ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u011",
+      "order": 43,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "臍帶首ニ纏者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u012",
+      "order": 44,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右手ノ中指ニテ候ヒ見ルニ催生タテバ兒ノ頭ワキ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u013",
+      "order": 45,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヘフルヽナリ其ヲ分辨サスルニハ右ノ中指ニ頭ノ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u014",
+      "order": 46,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "当リシキ左手ハ婦ノ横骨ノキハヘ横ニ当テ頭ト覚",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "キ",
+            "時"
+          ],
+          "reason": "疑為トキ合字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u015",
+      "order": 47,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "シキ処ヲ聡ト押ヘ右ノ中指ニテ候ヒ見ルニ胞衣キ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "聢",
+            "膝"
+          ],
+          "reason": "字形細部不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u016",
+      "order": 48,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "レサルキハ胞衣キルヘシ其旼胸下分辨ノ術ニテ押",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "キ",
+            "時"
+          ],
+          "reason": "疑為トキ合字"
+        },
+        {
+          "offset": 12,
+          "length": 1,
+          "candidates": [
+            "時"
+          ],
+          "reason": "疑為時的異體"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u017",
+      "order": 49,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "下シ右ノ次指ト中指ニテモコキ出スナレハ出ル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u018",
+      "order": 50,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u019",
+      "order": 51,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "兒ノ膝婦ノ横骨ニ係ル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u020",
+      "order": 52,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是ムツカシキ產ナリ催生タテバ兒ノ頭アトヘ引也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u001",
+      "order": 53,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "其股ハ医ノ右手ヲ婦ノ横骨ノ際ヘ横ニアテ児ノ膝",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "股",
+            "肢"
+          ],
+          "reason": "字形像股，但月旁右邊筆畫簡省，也可能讀作肢"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u002",
+      "order": 54,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ト覚シキ所ヲ腔ト押ヘ婦ノ鳩尾サキヘ押返シ左手",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 6,
+          "length": 1,
+          "candidates": [
+            "腔"
+          ],
+          "reason": "月旁加空形的寫法，這裡依字形錄作腔，正字不能確定"
+        },
+        {
+          "offset": 18,
+          "length": 1,
+          "candidates": [
+            "返",
+            "迯"
+          ],
+          "reason": "辶旁內部筆畫潦草，返和迯都有可能"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u003",
+      "order": 55,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヘシカトワタシ押下シ右手ノ中指ニテウカヾヒ見",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u004",
+      "order": 56,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ルニ胞衣キレサル𪜈ハ胞衣キルヘシ其𪜈胸下分辨",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 17,
+          "length": 1,
+          "candidates": [
+            "𪜈",
+            "時"
+          ],
+          "reason": "跟前面的トキ合字字形相近，這裡依字形錄作𪜈"
+        },
+        {
+          "offset": 18,
+          "length": 1,
+          "candidates": [
+            "胸",
+            "朐"
+          ],
+          "reason": "月旁右邊的內部筆畫不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u005",
+      "order": 57,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノ術ニテ押下シ右ノ次指ト中指ニテモコキ出スナ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u006",
+      "order": 58,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "レハ出ルモノナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u007",
+      "order": 59,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "児ノ肩婦ノ横骨ニ係ル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u008",
+      "order": 60,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "横ニ出ルニ極ルナリ其𪜈ハ出タル頭ヲ次指ト大拇",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u009",
+      "order": 61,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "指ニテ腔トツカミ婦ノ呼気ノ𪜈ニ押モドシ其𪜈ハ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "腔"
+          ],
+          "reason": "跟第2欄同一個月旁加空形的字，依字形錄作腔"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u010",
+      "order": 62,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "左手ハ婦ノ横骨ノキワヘ横ニ当テ陰体ナリト陽体",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u011",
+      "order": 63,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナリト左右一度ニ押下スナレハ頭ハツレテ出ル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u012",
+      "order": 64,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u013",
+      "order": 65,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "會陰ニ逆ル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u014",
+      "order": 66,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "婦ノ横骨ノ下ヘ児頭出タルヲ知ラズメ押カ故ニ肛",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u015",
+      "order": 67,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "門ヘハル又押カ故ニ陰門トノサカヒノ皮ヲカムル",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u016",
+      "order": 68,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナリ其𪜈ハ右手ノ次指ト中指ヲ出タル処ヘ当テ婦",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u017",
+      "order": 69,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノツク息ノ𪜈押上ルナレハ會陰ユルムナリ其時次指",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "𪜈",
+            "時"
+          ],
+          "reason": "字形較小，像トキ合字，下面沒有ニ"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u018",
+      "order": 70,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ト中指ヲ會陰ト頭ノ間ニサシ催生タツ𪜈ニ児ノ頭",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u019",
+      "order": 71,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲハ子ヲコスナラハ會陰ハヅレテ出ル者ナリ若又",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u020",
+      "order": 72,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "催生ヨハキ者ナラハ分辨ノ術ニテ押出スナラハ安",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u001",
+      "order": 73,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "安ト産出ルモノナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u002",
+      "order": 74,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "逆産二ケ條",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u003",
+      "order": 75,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "遠術者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u004",
+      "order": 76,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "出タル足ヲ左右ノ手ニテ腔トツカミ股ノ付根見ユ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 1,
+          "candidates": [
+            "腔"
+          ],
+          "reason": "月旁加空形的寫法，依字形錄作腔"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u005",
+      "order": 77,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ル程引出シ其足ヲ左手ヘ渡シ右中指ニテ候ヒ見ル",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 18,
+          "length": 1,
+          "candidates": [
+            "候",
+            "伺"
+          ],
+          "reason": "字形像候，但按語意也可能是伺"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u006",
+      "order": 78,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ニ見ヘタル𪜈ハ其足ヲ引先ナル足ト引ソロヘ出ス",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u007",
+      "order": 79,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヘシ然シ陽體ノ逆産ナレハ横骨ヘアキトカヽル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u008",
+      "order": 80,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナリソノ𪜈アキトヲハヅスニハ出タル足ヲ左ヘワ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u009",
+      "order": 81,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "タシ先ナル足ト引ソロヘ出スヘシ然シ右ノ手ニテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u010",
+      "order": 82,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ児ノ洞中ヲツカミ婦ノ呼気ノ𪜈ニ推シモドシヒ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "洞",
+            "胴"
+          ],
+          "reason": "偏旁看起來像氵，但按語意也可能是胴"
+        },
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "𪜈",
+            "股"
+          ],
+          "reason": "字形像トキ合字，也接近月旁字"
+        },
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "ヒ"
+          ],
+          "reason": "本欄最後一字，字形像ヒ，接到下一欄的子"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u011",
+      "order": 83,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "子リカヘスナレハ横骨ヨリ肥ハツレテ出ル者也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 1,
+          "candidates": [
+            "肥",
+            "胞",
+            "腰"
+          ],
+          "reason": "月旁右邊的部分不清，依字形暫錄作肥"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u012",
+      "order": 84,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "近術者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u013",
+      "order": 85,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "出タル足ヲ次指ニテ押ヘ中指ニテ候ヒ見ルニ見ヘ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u014",
+      "order": 86,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "タル𪜈ハ其足ヲヒキ先ナル足ト引揃ヘ前術ノ如ク",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u015",
+      "order": 87,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "出スヘシ又両ノ肘先横骨ヘカヽル𪜈ハ左手ニテ腔",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "腔"
+          ],
+          "reason": "月旁加空形的寫法，依字形錄作腔"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u016",
+      "order": 88,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "トツカミ右手ニテハ児ノ体中ヲツカミ婦ノツク息",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u017",
+      "order": 89,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノトキ押モトシ左右ヘヒ子ルナレハ肘ハツレテ出",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u018",
+      "order": 90,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ル者ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u019",
+      "order": 91,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "坐産二ケ條",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u020",
+      "order": 92,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "肛門ヲ顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u001",
+      "order": 93,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "逆産ノ返方ナリ婦ノ横骨ヘ児ノツマサキカヽルヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u002",
+      "order": 94,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "知ラズメ押カ故ニ肛門ヲ顕スナリ其时ハ右ノ次指",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "メ",
+            "〆"
+          ],
+          "reason": "The shape is close to メ but may be the shite abbreviation 〆."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u003",
+      "order": 95,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ト中指ヲ出タル処ヘアテ婦ノツク息ノ时推上ルナ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u004",
+      "order": 96,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "レハ児ノ足アラハルヽ者ナリ出タル足ハ次指ニテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u005",
+      "order": 97,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "押ヘ右ノ中指ニテ候ヒ見ルニ見ヘタル时ハ其足ヲ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "候",
+            "伺"
+          ],
+          "reason": "The shape is close to 候, but the sense may call for 伺."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u006",
+      "order": 98,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヒキ先ナル足トヒキソロヘ逆産ノ術ノ如ク出スヘ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u007",
+      "order": 99,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "シ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u008",
+      "order": 100,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "亀尾ヲ顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u009",
+      "order": 101,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是モ同ク横骨ヘ爪サキ係ルヲ知ラズメ押カ故ニ肛",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "メ",
+            "〆"
+          ],
+          "reason": "The shape is close to メ but may be the shite abbreviation 〆."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u010",
+      "order": 102,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "門ヲ露スナリ又押カ故ニ亀尾ヲアラハシ出ルナ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u011",
+      "order": 103,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "リ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u012",
+      "order": 104,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "其时モ右手ノ次指ト中指ヲ出タル所ヘ当テ婦ノ呼",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u013",
+      "order": 105,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "気ニ随テ押上ルナレハ児ノ足露ルヽモノナリ出タ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u014",
+      "order": 106,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "タル足ハ左手ヘワタシ右ノ中指ニテ候ヒ見ルニ見",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "候",
+            "伺"
+          ],
+          "reason": "The shape is close to 候, but the sense may call for 伺."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u015",
+      "order": 107,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヘタル时ハ其足ヲヒキ先ナル足ト引ソロヘ逆産ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u016",
+      "order": 108,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ出スヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u017",
+      "order": 109,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "横産五ケ條",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u018",
+      "order": 110,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "気海ヲ顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u019",
+      "order": 111,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "皆順産ノ返方也婦ノ横骨ヘ児ノ頭カヽルヲ知ズメ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "メ",
+            "〆"
+          ],
+          "reason": "The shape is close to メ but may be the shite abbreviation 〆."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u020",
+      "order": 112,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "押カ故ニ気海章門ヲ顕スヿモ有又背ヲ顕スヿモ有",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u021",
+      "order": 113,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又半手アラハスヿモアリ又半手半足顕スヿモアリ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "リ",
+            "ノ"
+          ],
+          "reason": "The final character is written quickly; its shape is close to ノ, but it is probably リ."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u001",
+      "order": 114,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "然シ此五ケ條ノ内ニテモ気海ヲ露スハムツカシキ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u002",
+      "order": 115,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "産ナリ臍帯先ニ出ルヿモ有其时右ノ中指ニテ候ヒ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 20,
+          "length": 1,
+          "candidates": [
+            "候",
+            "伺"
+          ],
+          "reason": "The shape is close to 候, but the sense may call for 伺."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u003",
+      "order": 116,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "見ルニ見ヘタル処ヨリ腸ヲ去逆産ニメ出スヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "メ",
+            "〆"
+          ],
+          "reason": "The shape is close to メ but may be the shite abbreviation 〆."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u004",
+      "order": 117,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "章門ヲ顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u005",
+      "order": 118,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "先横胎ノ術ニテ両股ノ附根ヨリ横骨ノ上ヘ両手ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u006",
+      "order": 119,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "腱トアテ婦ノ呼気ノ时左右一度ニ押返シ又頭足ヲ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "腱",
+            "脇"
+          ],
+          "reason": "The character has a 月 radical, but its right-hand component cannot be read with certainty."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u007",
+      "order": 120,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "腱ト監定シ左ニ児頭アラハ右ヲ押上ケ左ヲ下シ又",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "腱",
+            "脇"
+          ],
+          "reason": "Same shape as the uncertain first character of the previous column."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u008",
+      "order": 121,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "児頭右ニ見ヘハ左ヲ押上ケ右ヲ押下シ児体ヲ直ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u009",
+      "order": 122,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "シテ押下スヲ横胎ノ術ト云若此術ニテ巡ラサル时",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u010",
+      "order": 123,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ右ノ中指ニテ候ヒ見ルニ見ヘタル所ヨリ腸ヲ去",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "候",
+            "伺"
+          ],
+          "reason": "The shape is close to 候, but the sense may call for 伺."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u011",
+      "order": 124,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "逆産ニテ出スヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u012",
+      "order": 125,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "背ヲ顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u013",
+      "order": 126,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是モ同ク婦ノ両ノ股ノ付根ヘ左右ノ手ヲ横骨近カ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u014",
+      "order": 127,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ケテ腱ト押ヘ婦ノツク息ノ时押モドシ頭ト足トヲ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "腱",
+            "脇"
+          ],
+          "reason": "Same shape as the uncertain 月-radical character on the right face."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u015",
+      "order": 128,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "監定シテ頭ノ方ハ下ヘ押足ノ方ハ上ヘモドシ足。ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "。"
+          ],
+          "reason": "A small circle is written to the right of 足; it may be a correction mark tied to the head note. Its exact shape is recorded as seen."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u016",
+      "order": 129,
+      "page_id": "p010",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "足ハ是誤乎",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "ハ",
+            "ヽ"
+          ],
+          "reason": "The head-note characters are very small; the second character could be ハ or a ヽ-type mark."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u017",
+      "order": 130,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "モ亦隂体陽体ノ分チアル者ナリ然シ其时ハ順逆ヲ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "亦",
+            "赤"
+          ],
+          "reason": "The shape falls between 亦 and 赤."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u018",
+      "order": 131,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "イトハズ産セ安クメ出スカ術ナリ若又婦ノ勢イ日",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "メ",
+            "〆"
+          ],
+          "reason": "The shape is close to メ but may be the shite abbreviation 〆."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u019",
+      "order": 132,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ経テ衰フトキハ見ヘタル処ヨリ腸ヲ去リ逆産ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 17,
+          "length": 1,
+          "candidates": [
+            "去",
+            "太"
+          ],
+          "reason": "The shape is close to 太; it may be the cursive 去 seen earlier in the text."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u020",
+      "order": 133,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ出スヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u021",
+      "order": 134,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "半手半足ヲ露ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u001",
+      "order": 135,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "出タル手ヲ左ヘワタシ右ノ中指ニテ候ヒ見ルニ見",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u002",
+      "order": 136,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヘタル片ハ其足ヲヒキ先ナル手ハ左ノ手ニテ腟ト",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u003",
+      "order": 137,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ツカミ婦ノツク息ノ片押上ルナレハ児ノ頭上ル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u004",
+      "order": 138,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナリ出タル出ヲ左右ノ手ニテ腟トツカミ兒ノ股ノ附",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "足"
+          ],
+          "reason": "字形看起來像「出」，但按前後語境可能是「足」，照字形存疑"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u005",
+      "order": 139,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "根見ル程ヒキ出シ其足左右ヘワタシ右ノ中指ニテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u006",
+      "order": 140,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "候ヒ見ルニ見ヘタル片其足ヲヒキ先ナル足ト引",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u007",
+      "order": 141,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ソロヘ逆産ニテ出スヘシ然シ横産五箇條ノ内ニテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u008",
+      "order": 142,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "モ是治物ニナル者ナリ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "活"
+          ],
+          "reason": "左旁筆畫連寫，「治」「活」兩字難以分辨"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u009",
+      "order": 143,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "半手顕ス者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u010",
+      "order": 144,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "医ノ左右ノ手ニテ腟トツカミ婦ノツク息ノ寸横骨",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u011",
+      "order": 145,
+      "page_id": "p011",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "足ハ手誤",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u012",
+      "order": 146,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノ内ヘ押入陰門ノ口ヲ左ノ手ニテ蓋イ右ノ手ニテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u013",
+      "order": 147,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ臍下ト腹ヲ按シ順ナリト逆ナリト直ニメ出スヘ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "ヨ"
+          ],
+          "reason": "「下」字之下這個小字形狀不清，可能是「ト」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u014",
+      "order": 148,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "シ是モ亦直ニスルヿカナハザル片ハ出タル手ヲ左",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u015",
+      "order": 149,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右ノ足。ニテ腟トツカミ兒ノアバラ三枚見ユル程ヒ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [],
+          "reason": "原件是「足」字右下旁的小圈，與天頭旁記「足ハ手誤」對應，這裡借「。」記錄位置"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u016",
+      "order": 150,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "キ出シ其手左ヘワタシ右ノ中指ニテ候ヒ見ルニ見",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u017",
+      "order": 151,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヘタル処ヨリ腸ヲ去逆産ニテ出スヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 6,
+          "length": 1,
+          "candidates": [
+            "膓"
+          ],
+          "reason": "右旁草寫，不能確定是「腸」還是異體「膓」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u018",
+      "order": 152,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "連胎三箇條",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u019",
+      "order": 153,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "兩児共ニ進ミ出ントスル者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u020",
+      "order": 154,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "先兩児共ニス、ミ出ントスル片ハ左成𪜈右ナリ𪜈",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u021",
+      "order": 155,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一人ノ児ヲ押ヒテ片方ノ児ヲ押スナリ又兩児共ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u001",
+      "order": 156,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "横骨キハ迄下リ生レ出ントスル片ハ婦ノツク息ノ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u002",
+      "order": 157,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "寸片方ノ児ヲ押上ルナレハ片方ノ兒ハ出ルモノ也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u003",
+      "order": 158,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "連胎三ヶ條ノ内ニテモ出シ安キ産ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u004",
+      "order": 159,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "順横産ノ連胎者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u005",
+      "order": 160,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "下モ順産ニテ上横産ノ連胎ハムツカシキ産ナリ順",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u006",
+      "order": 161,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "産ハ順ノ術ニテ出セ𪜈児ノ腰マテ抜テヌケザルハ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u007",
+      "order": 162,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是上横産カクサビ児トナル其寸ハ順ノ産ノ附根ヘ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u008",
+      "order": 163,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "医ノ右ノ中指ヲ入肛門ノ方ヘクリ出スナレハ順産",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u009",
+      "order": 164,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ出ル者ナリ残リシ横産ハ横産ノ術ニテ出スヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u010",
+      "order": 165,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "兩胎逆産者",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u011",
+      "order": 166,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是ハ順連胎ノ返方ニテ兩児𪜈ニ半足ツ、顕スヿモ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u012",
+      "order": 167,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "アリ又兩足ツ、露スヿモアリ又半手兩足ト顕スモ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u013",
+      "order": 168,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "アリ片児ハ坐産ニテ片児ハ半足顕スモアリ是ハ連",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u014",
+      "order": 169,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "胎三ケ條ノ内ニテモムツカシキ産ナリ如何ナレハ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u015",
+      "order": 170,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "先タテナル児ノ服下ヘ坐産ノ兒ノ頭ヲ入テオルヿ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "股"
+          ],
+          "reason": "字形近「服」，但按文意可能是「股」，照字形存疑"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u016",
+      "order": 171,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "有又坐産ノ児ノ頭ヘタテナル児ノ頤係リテオルヿ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u017",
+      "order": 172,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "モアル者ナリ先其片ハ按腹ヨリ監定メ係リア",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "鑒",
+            "鑑"
+          ],
+          "reason": "下半部筆畫簡省，不能確定是「監」還是「鑒」「鑑」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u018",
+      "order": 173,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ル兒頭ヲハヅシ出タル足ヲ左ノ手ニテ腟トツカミ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u019",
+      "order": 174,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又坐産ノ児ヲ押上ル片ニ其足ヲヒキ右ノ中指ニテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u020",
+      "order": 175,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ウカヾヒ見ルニ見ヘタル寸ハ其足ヲヒキ先ナル足",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u001",
+      "order": 176,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ト引ソロヘ逆産ノ通リ出スヘシ",
+      "bbox": [
+        1735,
+        285,
+        1790,
+        650
+      ],
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [
+            "シ"
+          ],
+          "reason": "末字較小，緊貼欄尾，筆形接近片假名シ"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u002",
+      "order": 177,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右産傳十七個條",
+      "bbox": [
+        1675,
+        380,
+        1725,
+        625
+      ],
+      "uncertainties": [],
+      "gaps": []
+    }
+  ]
+}

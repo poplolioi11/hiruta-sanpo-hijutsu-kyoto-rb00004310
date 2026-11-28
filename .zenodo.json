@@ -1,0 +1,39 @@
+{
+  "title": "《東翁蛭田先生產法秘術》影像轉錄初錄",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Chu, Chen-Yu",
+      "orcid": "0009-0003-9738-6914"
+    }
+  ],
+  "description": "<p>本冊為京都大學富士川文庫所藏產科傳授寫本，保留正文、自題及書衣的影像定位，可供日本醫學史與傳書研究。</p><p>A Japanese obstetrical manuscript from the Fujikawa Collection, with image-linked transcription and records of the original cover and textual scope.</p><p>京都大學富士川文庫藏和大寫本一冊，ト/198。本版納入第 3–14 幅，共 12 幅，館方來源合計 14 幅。第 1–2 幅在本版範圍之外。</p><p>原答保留 177 個文字單位、77 筆疑讀與 2 筆缺口。本版排除館藏後加標記 4 個單位。 AI 初錄、人工未校。</p><p>京都大學依其公開政策，在確認原資料的著作權保護期屆滿後才提供數位影像。本版發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "keywords": [
+    "東翁蛭田先生產法秘術",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "日本醫學史",
+    "產科史",
+    "傳授寫本",
+    "和漢混寫",
+    "history of obstetrics",
+    "history of Japanese medicine",
+    "medical manuscripts"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004310",
+      "scheme": "url",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/hiruta-sanpo-hijutsu-kyoto-rb00004310/releases/tag/v0.1.0",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ],
+  "license": "cc-by-4.0"
+}
