@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
   "type": "dataset",
-  "title": "《東翁蛭田先生產法秘術》影像轉錄初錄",
+  "title": "東翁蛭田先生產法秘術(京都大學 RB00004310,寫本)轉錄 / Tōō Hiruta Sensei sanpō hijutsu [Obstetrical Manuscript of Hiruta Tōō]: Transcription",
   "version": "0.1.0",
   "authors": [
     {
@@ -13,19 +13,36 @@
     }
   ],
   "keywords": [
-    "東翁蛭田先生產法秘術",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
+    "History of Japanese Medicine",
     "產科史",
-    "傳授寫本",
-    "和漢混寫",
-    "history of obstetrics",
-    "history of Japanese medicine",
-    "medical manuscripts"
+    "History of Obstetrics",
+    "醫學傳承",
+    "Transmission of Medical Knowledge",
+    "東翁蛭田先生產法秘術",
+    "Tōō Hiruta Sensei sanpō hijutsu",
+    "RB00004310",
+    "Medical manuscripts",
+    "醫學寫本",
+    "Medical knowledge transmission",
+    "醫學知識傳承",
+    "孕產婦健康",
+    "Maternal health",
+    "日本醫學",
+    "Japanese medicine",
+    "產科",
+    "Obstetrics"
   ],
   "url": "https://github.com/poplolioi11/hiruta-sanpo-hijutsu-kyoto-rb00004310",
-  "date-released": "2026-11-29"
+  "date-released": "2026-11-29",
+  "doi": "10.5281/zenodo.24633204",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24633203",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }
